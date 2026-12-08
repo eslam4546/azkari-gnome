@@ -1,0 +1,13 @@
+{
+  "uuid": "azkari@eslam",
+  "name": "Azkari - Top Bar Adhkar & Reminders (أذكاري)",
+  "description": "Smart offline Islamic Adhkar and daily reminders indicator for the GNOME top bar with accurate astronomical prayer times, desktop notifications, and an interactive Tasbih counter.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "50"
+  ],
+  "url": "https://github.com/eslam/azkari-gnome",
+  "version": 1
+}
